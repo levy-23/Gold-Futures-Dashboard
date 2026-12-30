@@ -7,6 +7,15 @@ A personalized decision support dashboard for retail investors considering gold 
 You input your portfolio, risk tolerance, and investment horizon. The tool runs forecasting, optimization, simulation, and decision analysis to give you a personalized recommendation on gold allocation.
 
 
+## Pipeline
+
+```
+CSV -> cleaning -> lag and return features -> forecasting (XGBoost, random forest, ARIMA, GARCH)
+    -> portfolio optimizer and risk analysis -> Streamlit dashboard
+```
+
+Code is in `src/`: `data_loader.py` (cleaning and features), `forecasting.py`, `portfolio_optimizer.py`, `risk_analysis.py`.
+
 ## Quick Start
 
 ```bash
